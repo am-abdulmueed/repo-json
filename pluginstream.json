@@ -1,5 +1,5 @@
 {
-  "name": "PluginStream Repositories Master List",
+  "name": "CloudStream Repositories Master List",
   "version": 1,
   "last_updated": "2026-05-02",
   "repositories": [
@@ -7,11 +7,6 @@
       "name": "PluginStream",
       "url": "https://raw.githubusercontent.com/recloudstream/extensions/master/repo.json",
       "description": "Official repository - Dailymotion, Invidious (YouTube), Twitch and more."
-    },
-    {
-      "name": "MegaRepo",
-      "url": "https://raw.githubusercontent.com/self-similarity/MegaRepo/builds/repo.json",
-      "description": "Mega plugin that adds all repositories automatically (uninstall after use if not needed)."
     },
     {
       "name": "Phisher Repo",
@@ -74,11 +69,6 @@
       "description": "Bangladeshi / BDix repositories"
     },
     {
-      "name": "Kraptor",
-      "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/refs/heads/master/repo.json",
-      "description": "Large Turkish repository (Dizi, Film, Anime etc.)"
-    },
-    {
       "name": "German Providers",
       "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json",
       "description": "German providers repository"
@@ -102,11 +92,6 @@
       "name": "Vietnamese",
       "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/repo.json",
       "description": "Vietnamese repository"
-    },
-    {
-      "name": "Pitipitii",
-      "url": "https://raw.githubusercontent.com/sarapcanagii/Pitipitii/master/repo.json",
-      "description": "NeonSpor"
     },
     {
       "name": "LietRepo",
